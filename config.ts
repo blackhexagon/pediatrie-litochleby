@@ -6,16 +6,19 @@ export default {
   title: "Pediatrie Litochleby",
   news: [
     {
-      text: `<strong>V době letních prázdnin ordinační doba PRO NEMOCNÉ 8–11 hod.</strong><br><br>V termínu <strong>30. 6. – 18. 7.</strong> a <strong>10. 8. – 14. 8.</strong> čerpá dovolenou ordinace MUDr. Konopáskové. Zastupuje MUDr. Kohoutová, čekárna naproti. Tel. 272 919 657.<br><br>V termínu <strong>20. 7. – 9. 8.</strong> a <strong>17. 8. – 21. 8.</strong> čerpá dovolenou ordinace MUDr. Kohoutové. Zastupuje MUDr. Konopásková, čekárna naproti. Tel. 272 919 633.<br><br>Poslední pacient bude ošetřen 30 min před koncem ordinační doby.`,
+      text: `<strong>Dne 30. 10. 2026 čerpáme dovolenou.</strong> Akutní případy ošetří MUDr. Kohoutová, čekárna naproti. Tel. 272 919 657.`,
     },
     {
-      text: `Prosíme rodiče o včasné zajištění potřebných potvrzení na tábory. V době dovolených je provoz omezen. Děkujeme za pochopení.`,
+      text: `Zájemce o očkování proti chřipce prosíme, aby nás kontaktovali.`,
+    },
+    {
+      text: `Prosíme dotyčného, který si omylem odnesl klíče od toalety, o jejich navrácení.`,
     },
     {
       text: `Možnost bezjehlové aplikace. Možné pro subkutánní i intramuskulární očkování bez použití jehly. Dostupné v naší ordinaci od 1. 3. 2026. Poplatek 350 Kč za aplikaci.`,
     },
     {
-      text: `Od října 2025 bude dostupné pro kojence narozené od 4/2025 očkování RSV monoklonální protilátkou.`,
+      text: `Od října 2026 bude dostupné pro kojence narozené od 4/2026 očkování RSV monoklonální protilátkou.`,
     },
     {
       text: `Termíny na předporodní konzultace: vždy 3. čtvrtek v měsíci od 8 hodiny.`,
