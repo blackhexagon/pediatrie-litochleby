@@ -1,4 +1,5 @@
 ---
+import "../styles/global.css";
 import config from "../../config";
 import logoOZP from "../images/logo_ozp.svg";
 import logoMZV from "../images/logo_mzv.svg";
@@ -10,7 +11,7 @@ import { Image } from "astro:assets";
 import Heading from "../components/Heading.astro";
 import { Size } from "../types";
 interface Props {
-  title: string;
+  title?: string;
   description: string;
 }
 const currentPath = Astro.url.pathname;
@@ -53,7 +54,7 @@ const { title, description } = Astro.props;
       <div class="container flex items-center justify-between gap-8">
         <a
           href="/"
-          class="inline-flex text-amber-800 items-center gap-6 font-bold md:text-xl hover:text-amber-900 relative z-20 outline-none focus:text-amber-700"
+          class="inline-flex text-amber-800 items-center gap-6 font-bold md:text-xl hover:text-amber-900 relative z-20 outline-hidden focus:text-amber-700"
         >
           <Heading size={Size.XS}>
             {config.title}
@@ -71,7 +72,7 @@ const { title, description } = Astro.props;
             class:list={[
               "flex gap-4 xl:gap-8 transition-transform items-center justify-center",
               "fixed top-0 right-full w-screen h-screen peer-checked:translate-x-full bg-amber-50 z-10 flex-col",
-              "lg:!static lg:w-auto lg:h-auto lg:flex-row lg:bg-transparent",
+              "lg:static! lg:w-auto lg:h-auto lg:flex-row lg:bg-transparent",
             ]}
           >
             {
@@ -80,7 +81,7 @@ const { title, description } = Astro.props;
                   <a
                     href={link.path}
                     class:list={[
-                      "uppercase py-2 font-bold hover:text-amber-800 transition-all tracking-wider whitespace-nowrap text-sm outline-none",
+                      "uppercase py-2 font-bold hover:text-amber-800 transition-all tracking-wider whitespace-nowrap text-sm outline-hidden",
                       "focus:text-amber-500 focus:border-b-2 focus:border-amber-600",
                       currentPath.startsWith(link.path) &&
                         "text-amber-600 border-b-2 border-amber-600",
@@ -167,7 +168,7 @@ const { title, description } = Astro.props;
           />
         </figure>
         <article class="space-y-2">
-          <strong> Ordinační hodiny pro nemocné</strong>
+          <strong class="block">Ordinační hodiny pro nemocné</strong>
           <ul class="space-y-1">
             {
               config.openingHours.map(([day, hours]) => (
@@ -185,7 +186,7 @@ const { title, description } = Astro.props;
           </p>
         </article>
         <article class="space-y-2">
-          <strong>Ordinační hodiny pro objednané</strong>
+          <strong class="block">Ordinační hodiny pro objednané</strong>
           <ul class="space-y-1">
             {
               config.controlHours.map(([day, hours]) => (

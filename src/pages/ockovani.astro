@@ -86,24 +86,22 @@ import Intro from "../components/Intro.astro";
     >
     </div>
     <script>
-      !(function (e, n, i, s) {
-        var d = "InfogramEmbeds";
-        var o = e.getElementsByTagName(n)[0];
-        if (window[d] && window[d].initialized)
-          window[d].process && window[d].process();
-        else if (!e.getElementById(i)) {
-          var r = e.createElement(n);
-          (r.async = 1),
-            (r.id = i),
-            (r.src = s),
-            o.parentNode.insertBefore(r, o);
+      const scriptId = "infogram-async";
+      const embeds = (
+        window as Window & {
+          InfogramEmbeds?: { initialized?: boolean; process?: () => void };
         }
-      })(
-        document,
-        "script",
-        "infogram-async",
-        "https://e.infogram.com/js/dist/embed-loader-min.js",
-      );
+      ).InfogramEmbeds;
+
+      if (embeds?.initialized) {
+        embeds.process?.();
+      } else if (!document.getElementById(scriptId)) {
+        const script = document.createElement("script");
+        script.async = true;
+        script.id = scriptId;
+        script.src = "https://e.infogram.com/js/dist/embed-loader-min.js";
+        document.head.appendChild(script);
+      }
     </script>
   </section>
 </Layout>

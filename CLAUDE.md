@@ -4,27 +4,30 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is a **static website for a Czech pediatric clinic** (Pediatrie Litochleby) located in Prague-Chodov. Built with **Astro 4.0**, **TypeScript**, and **Tailwind CSS**, the site provides information about clinic services, team, opening hours, vaccination schedules, and patient registration.
+This is a **static website for a Czech pediatric clinic** (Pediatrie Litochleby) located in Prague-Chodov. Built with **Astro 7**, **TypeScript**, and **Tailwind CSS 4**, the site provides information about clinic services, team, opening hours, vaccination schedules, and patient registration.
 
 **Production URL:** https://pediatrielitochleby.cz
 
 ## Development Commands
 
 ```bash
+# Install dependencies (pnpm, Node >= 22.12)
+pnpm install
+
 # Start development server (localhost:4321)
-npm run dev
+pnpm dev
 
 # Build for production (includes type checking)
-npm run build
+pnpm build
 
 # Quick build without type checking
-npm run build:temp
+pnpm build:temp
 
 # Preview production build locally
-npm run preview
+pnpm preview
 
 # Generate new component using Plop
-npm run gen
+pnpm gen
 ```
 
 ## Architecture and Key Patterns
@@ -94,10 +97,10 @@ Type definitions live in `src/types.ts`. Currently minimal (just a `Size` enum) 
 
 ## Styling with Tailwind
 
-**Custom Tailwind configuration** (`tailwind.config.mjs`):
+**Custom Tailwind configuration** (CSS-based, `src/styles/global.css`, loaded via `@tailwindcss/vite` in `astro.config.mjs`):
 - **Font:** Josefin Sans (loaded from `public/fonts/`)
 - **Container:** Centered with 1rem padding
-- **Custom variants:** `first-child:`, `last-child:`, `penultimate-child:`, `child:`, `child-hover:` for advanced styling
+- **Custom variants:** `first-child:`, `second-child:`, `penultimate-child:`, `last-child:` (target direct children)
 
 The project uses utility-first Tailwind classes. Avoid adding custom CSS unless absolutely necessary.
 
@@ -106,7 +109,7 @@ The project uses utility-first Tailwind classes. Avoid adding custom CSS unless 
 Use Plop to scaffold new components:
 
 ```bash
-npm run gen
+pnpm gen
 ```
 
 Prompts for component name, HTML tag, and props. Generates component file based on `plop-templates/component.hbs`.
@@ -115,7 +118,7 @@ Prompts for component name, HTML tag, and props. Generates component file based 
 
 **Automated CI/CD via GitHub Actions** (`.github/workflows/astro.yml`):
 - Triggered on push to `master` or manual dispatch
-- Builds with Node 20.x
+- Builds with Node 24 and pnpm (version pinned via `packageManager` in `package.json`)
 - Deploys to GitHub Pages automatically
 
 **Manual deployment:** Just push to `master` branch - GitHub Actions handles the rest.
@@ -172,7 +175,7 @@ Team data is stored in `config.ts`. Update there and the team page (`nas-tym.ast
 2. Changes propagate automatically to all pages
 
 ### Changing colors/branding
-1. Edit `tailwind.config.mjs` for theme changes
+1. Edit the `@theme` block in `src/styles/global.css` for theme changes
 2. Most colors use Tailwind's default palette
 
 ### Adding insurance provider

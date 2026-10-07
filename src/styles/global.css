@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Josefin Sans", sans-serif;
+}
+
+@utility container {
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+@custom-variant first-child (&>*:first-child);
+@custom-variant second-child (&>*:nth-child(2));
+@custom-variant penultimate-child (&>*:nth-last-child(2));
+@custom-variant last-child (&>*:last-child);

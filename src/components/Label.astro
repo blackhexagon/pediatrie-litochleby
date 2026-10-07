@@ -1,11 +1,13 @@
 ---
+import type { HTMLTag } from "astro/types";
+
 interface Props {
-  as: string;
+  as?: HTMLTag;
 }
 
 const { as: Element = "strong" } = Astro.props;
 ---
 
-<Element class="uppercase tracking-wider text-gray-900 font-bold">
+<Element class="block uppercase tracking-wider text-gray-900 font-bold">
   <slot />
 </Element>
