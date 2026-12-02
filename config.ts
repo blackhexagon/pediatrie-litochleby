@@ -6,19 +6,10 @@ export default {
   title: "Pediatrie Litochleby",
   news: [
     {
-      text: `<strong>Dne 30. 10. 2026 čerpáme dovolenou.</strong> Akutní případy ošetří MUDr. Kohoutová, čekárna naproti. Tel. 272 919 657.`,
-    },
-    {
-      text: `Zájemce o očkování proti chřipce prosíme, aby nás kontaktovali.`,
-    },
-    {
-      text: `Prosíme dotyčného, který si omylem odnesl klíče od toalety, o jejich navrácení.`,
+      text: `<strong>Ordinační doba o vánočních svátcích 22. 12. – 31. 12. 2026</strong><br><br><strong>22. 12., 23. 12., 28. 12., 29. 12. a 30. 12.</strong> ordinujeme 8–11 hod.<br><br><strong>31. 12. neordinujeme.</strong> Akutní případy ošetří MUDr. Kohoutová, čekárna naproti, 8–10 hod. Tel. 272 919 657.`,
     },
     {
       text: `Možnost bezjehlové aplikace. Možné pro subkutánní i intramuskulární očkování bez použití jehly. Dostupné v naší ordinaci od 1. 3. 2026. Poplatek 350 Kč za aplikaci.`,
-    },
-    {
-      text: `Od října 2026 bude dostupné pro kojence narozené od 4/2026 očkování RSV monoklonální protilátkou.`,
     },
     {
       text: `Termíny na předporodní konzultace: vždy 3. čtvrtek v měsíci od 8 hodiny.`,
