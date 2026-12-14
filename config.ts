@@ -6,6 +6,9 @@ export default {
   title: "Pediatrie Litochleby",
   news: [
     {
+      text: `<strong>Čtvrtek 17. 12. 2026</strong> – předporodní konzultace se nekonají.<br><br><strong>Pátek 18. 12. 2026 neordinujeme.</strong> Akutní případy ošetří MUDr. Kohoutová, čekárna naproti. Tel. 272 919 657.`,
+    },
+    {
       text: `<strong>Ordinační doba o vánočních svátcích 22. 12. – 31. 12. 2026</strong><br><br><strong>22. 12., 23. 12., 28. 12., 29. 12. a 30. 12.</strong> ordinujeme 8–11 hod.<br><br><strong>31. 12. neordinujeme.</strong> Akutní případy ošetří MUDr. Kohoutová, čekárna naproti, 8–10 hod. Tel. 272 919 657.`,
     },
     {
